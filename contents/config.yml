@@ -1,5 +1,68 @@
-title: Heng Zhang's Homepage
-page-top-title: Heng Zhang
-top-section-bg-text: Good good study, day day up.
-home-subtitle: Heng Zhang
-copyright-text: 
+# 全站资料。修改姓名、头像、导航或页脚时编辑这里。
+default_language: zh
+
+name:
+  zh: 张衡
+  en: Heng Zhang
+
+site_title:
+  zh: 张衡 · 数学小花园
+  en: Heng Zhang · A Little Math Garden
+
+description:
+  zh: 张衡的学术主页，研究方向为几何分析与谱理论。
+  en: Academic homepage of Heng Zhang, working in geometric analysis and spectral theory.
+
+role:
+  zh: 博士研究生
+  en: Ph.D. Student
+
+school:
+  zh: 数学科学学院
+  en: School of Mathematical Sciences
+
+institution:
+  zh: 中国科学技术大学
+  en: University of Science and Technology of China
+
+topics:
+  zh: [几何分析, 谱理论]
+  en: [Geometric analysis, Spectral theory]
+
+avatar: static/assets/img/photo.png
+favicon: static/assets/favicon.ico
+github: https://github.com/Hengz1231
+emails:
+  - hengz@mail.ustc.edu.cn
+  - 2501260820@qq.com
+
+motto:
+  zh: 好好学习，天天向上。
+  en: Good good study, day day up.
+
+# 这里的排列顺序就是导航顺序。“其它”放在“学术足迹”之后。
+navigation:
+  - key: home
+    file: index.html
+    zh: 关于我
+    en: About
+  - key: publications
+    file: publications.html
+    zh: 研究与论文
+    en: Research
+  - key: talks
+    file: talks.html
+    zh: 学术报告
+    en: Talks
+  - key: teaching
+    file: teaching.html
+    zh: 教学
+    en: Teaching
+  - key: travel
+    file: travel.html
+    zh: 学术足迹
+    en: Academic life
+  - key: others
+    file: others.html
+    zh: 其它
+    en: Other
