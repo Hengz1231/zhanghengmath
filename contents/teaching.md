@@ -1,2 +1,5 @@
+<!-- lang:zh -->
+教学内容待更新。
 
-- To be added.
+<!-- lang:en -->
+Teaching information will be added here.
