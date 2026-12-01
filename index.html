@@ -1,49 +1,42 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-CN">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Heng Zhang 的学术主页：几何分析、谱理论与数学生活。">
-  <meta name="theme-color" content="#f3effa">
+  <meta name="description" content="张衡的学术主页，研究方向为几何分析与谱理论。">
 
-  <title>Heng Zhang · 数学小花园</title>
+  <title>张衡 · 数学小花园</title>
 
-  <link id="canonical" rel="canonical" href="https://hengz1231.github.io/zhanghengmath/index.html">
-  <link rel="alternate" hreflang="zh-CN" href="https://hengz1231.github.io/zhanghengmath/index.html?lang=zh">
-  <link rel="alternate" hreflang="en" href="https://hengz1231.github.io/zhanghengmath/index.html?lang=en">
-  <link rel="icon" href="static/assets/favicon.ico">
+  <link id="favicon" rel="icon" href="static/assets/favicon.ico">
 
-  <script>
-    document.documentElement.classList.add('js');
-  </script>
+  <!-- 加载公共样式 -->
+  <link rel="stylesheet" href="static/css/main.css?v=avatar2">
 
-  <style>
-    :root {
-      --bg: #fffefa;
-      --ink: #353342;
-      --muted: #70677b;
-      --purple: #70539a;
-      --lavender: #f1ebf8;
-      --mint: #edf5ef;
-      --pink: #fbecf0;
-      --line: #e5ddec;
-      --yellow: #ffe4a0;
-    }
+  <!-- 按顺序加载解析器和网站脚本 -->
+  <script defer src="static/js/js-yaml.min.js"></script>
+  <script defer src="static/js/marked.min.js"></script>
+  <script defer src="static/js/scripts.js?v=avatar2"></script>
+</head>
 
-    * { box-sizing: border-box; }
+<body data-page="home">
+  <a class="skip" href="#main">跳到正文</a>
 
-    html {
-      scroll-behavior: smooth;
-      scroll-padding-top: 110px;
-    }
+  <header id="siteHeader" class="site-header"></header>
 
-    body {
-      margin: 0;
-      background: var(--bg);
-      color: var(--ink);
-      font: 16px/1.8 system-ui, -apple-system, "PingFang SC",
-        "Microsoft YaHei", sans-serif;
-    }
+  <main id="main" aria-busy="true">
+    <p class="wrap loading">正在加载… / Loading…</p>
+  </main>
+
+  <footer id="siteFooter" class="site-footer"></footer>
+
+  <noscript>
+    <p class="wrap loading">
+      请启用 JavaScript 以显示页面内容。
+      / Please enable JavaScript to view this page.
+    </p>
+  </noscript>
+</body>
+</html>
 
     a {
       color: inherit;
