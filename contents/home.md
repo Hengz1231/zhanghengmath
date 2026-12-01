@@ -5,7 +5,7 @@
 
 我目前主要关心流形和离散图背景下的几何分析与谱理论，特别是如下两类话题。
 
-### 几何分析
+### 曲率、几何与拓扑
 
 标量曲率与 Ricci 曲率相关问题。
 
@@ -25,11 +25,11 @@ I am Heng Zhang, a Ph.D. student at the School of Mathematical Sciences, Univers
 
 My research lies at the intersection of geometric analysis and spectral theory, with a focus on the following two directions.
 
-### Geometric analysis
+### Curvature, Geometry and Topology
 
 Problems related to scalar curvature and Ricci curvature.
 
-### Spectral theory
+### Spectral Theory
 
 The spectrum of graphs and manifolds and its applications.
 
