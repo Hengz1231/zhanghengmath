@@ -17,17 +17,17 @@ role:
   zh: 博士研究生
   en: Ph.D. Student
 
+institution:
+  zh: 中国科学技术大学
+  en: University of Science and Technology of China
+  
 school:
   zh: 数学科学学院
   en: School of Mathematical Sciences
 
-institution:
-  zh: 中国科学技术大学
-  en: University of Science and Technology of China
-
 topics:
-  zh: [几何分析, 谱理论]
-  en: [Geometric analysis, Spectral theory]
+  zh: [几何分析, 谱理论, 图论]
+  en: [Geometric analysis, Spectral theory, Grraph theory]
 
 avatar: static/assets/img/photo.png
 favicon: static/assets/favicon.ico
