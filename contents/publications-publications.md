@@ -1,9 +1,17 @@
 <!-- lang:zh -->
+### Critical points of first eigenfunctions on positively curved 2-spheres
+
+**Heng Zhang**
+
+The Journal of Geometric Analysis，accepted.
+
+
+
 ### Existence results for Tzitzeica equation via topological degree method on graphs
 
 Kaizhe Chen and **Heng Zhang**
 
-Communications in Mathematics and Statistics，已录用。
+Communications in Mathematics and Statistics，accepted.
 
 ### [Scalar-Flatness for Critical Metrics of the L²-Scalar Curvature Functional in Dimensions 5 ≤ n ≤ 9](https://www.sciencedirect.com/science/article/abs/pii/S0021782426001583)
 
