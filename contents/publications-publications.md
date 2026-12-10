@@ -3,7 +3,7 @@
 
 **Heng Zhang**
 
-The Journal of Geometric Analysis，accepted.
+The Journal of Geometric Analysis，已接收.
 
 
 
@@ -11,7 +11,7 @@ The Journal of Geometric Analysis，accepted.
 
 Kaizhe Chen and **Heng Zhang**
 
-Communications in Mathematics and Statistics，accepted.
+Communications in Mathematics and Statistics，已接收.
 
 ### [Scalar-Flatness for Critical Metrics of the L²-Scalar Curvature Functional in Dimensions 5 ≤ n ≤ 9](https://www.sciencedirect.com/science/article/abs/pii/S0021782426001583)
 
@@ -38,6 +38,12 @@ Shiping Liu and **Heng Zhang**
 Graphs and Combinatorics **41**, 106 (2025).
 
 <!-- lang:en -->
+### Critical points of first eigenfunctions on positively curved 2-spheres
+
+**Heng Zhang**
+
+The Journal of Geometric Analysis，accepted.
+
 ### Existence results for Tzitzeica equation via topological degree method on graphs
 
 Kaizhe Chen and **Heng Zhang**
