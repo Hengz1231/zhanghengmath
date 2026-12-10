@@ -32,7 +32,8 @@
   上海大学 · 中国，上海
 
 ## 学术访问
-
+- **2026 年 12 月 6 日—9 日**  
+  清华大学丘成桐数学中心 · 中国，北京
 - **2026 年 9 月 9 日—13 日**  
   中国科学院数学与系统科学研究院数学研究所 · 中国，北京
 - **2026 年 1 月 18 日—22 日**  
@@ -72,7 +73,8 @@
   Shanghai University · Shanghai, China
 
 ## Academic visits
-
+- **December 6–9, 2026**  
+  Yau Mathematical Sciences Center, Tsinghua University · Beijing, China
 - **September 9–13, 2026**  
   Institute of Mathematics, AMSS of Chinese Academy of Sciences · Beijing, China
 - **January 18–22, 2026**  
