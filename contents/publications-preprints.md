@@ -1,7 +1,7 @@
 <!-- lang:zh -->
 ### [Immersed hypersurfaces with positive first Newton transformation](https://arxiv.org/abs/arXiv:2609.26665)
 
-Jiangcheng You and **Heng Zhang**
+Shing-Tung Yau, Jiangcheng You and **Heng Zhang**
 
 arXiv:2609.26665 · 预印本
 
@@ -20,7 +20,7 @@ arXiv:2511.10358 · 预印本
 <!-- lang:en -->
 ### [Immersed hypersurfaces with positive first Newton transformation](https://arxiv.org/abs/arXiv:2609.26665)
 
-Jiangcheng You and **Heng Zhang**
+Shing-Tung Yau, Jiangcheng You and **Heng Zhang**
 
 arXiv:2609.26665 · Preprint
 
